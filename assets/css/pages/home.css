@@ -1,0 +1,382 @@
+/* バナー */
+.hero-banner {
+  background: url("../../../assets/img/home/住宅6_m.webp");
+  padding: 0;
+  height: 20em;
+  color: var(--heading-color);
+  position: relative;
+}
+
+/* バナー内レイアウト */
+.banner-content {
+  display: flex;
+  position: relative;
+  height: 100%;
+  justify-content: center;
+  align-items: center;
+  padding-top: 10px;
+}
+
+/* バナーテキスト */
+.banner-text-cont {
+  position: relative;
+  text-align: start;
+}
+
+.banner-text-cont h2 {
+  font-size: 50px;
+}
+
+.banner-text-cont h2,
+.banner-text-cont p {
+  font-weight: bold;
+  text-shadow:
+    0 0 5px white,
+    0 0 10px white,
+    0 0 15px white;
+}
+
+.banner-text-cont button {
+  background: #f37321;
+  margin-top: 7px;
+}
+
+/* バナー画像 */
+.banner-image {
+  height: 90%;
+  width: auto;
+  align-self: end;
+}
+
+/* バナー レスポンシブ */
+@media (max-width: 768px) {
+  .banner-text-cont h2 {
+    font-size: 30px;
+  }
+}
+
+@media (max-width: 552px) {
+  .hero-banner {
+    height: 13em;
+  }
+
+  .banner-text-cont h2 {
+    font-size: 20px;
+  }
+
+  .banner-text-cont button {
+    font-size: 14px;
+  }
+
+  .banner-image {
+    height: 81%;
+  }
+}
+
+/* 連絡バー */
+.contact-bar {
+  padding: 3px;
+  background-color: var(--light-background-color);
+}
+
+.contact-bar * {
+  font-size: 14px;
+  color: var(--default-color);
+}
+
+.contact-bar i {
+  margin-right: 10px;
+}
+
+/* 連絡バー レスポンシブ */
+@media (max-width: 780px) {
+  .contact-bar .row .col:first-child {
+    display: none;
+  }
+}
+
+.info-stack {
+  display: flex;
+  justify-content: center;
+}
+
+/* サービス */
+.services-list .service-overlay {
+  background: linear-gradient(
+    rgba(27, 47, 69, 0),
+    rgba(27, 47, 69, 0.3),
+    rgba(27, 47, 69, 0.9)
+  );
+}
+
+.services-list .service-content {
+  color: var(--surface-color);
+  position: absolute;
+  bottom: 0;
+}
+
+.services-list .service-title {
+  color: inherit;
+  font-weight: bold;
+  margin-bottom: 2px;
+}
+
+.services-list .card {
+  overflow: hidden;
+}
+
+.services-list .card .card-img {
+  transition: 0.5s;
+}
+
+.services-list .card:hover .card-img {
+  transform: scale(1.1);
+}
+
+/* サービス レスポンシブ */
+@media (max-width: 991px) {
+  .services-list .service-title {
+    font-size: 19px;
+  }
+}
+
+@media (min-width: 992px) {
+  .services-list .row {
+    width: 85%;
+    margin: auto;
+  }
+}
+
+/* 補助リンク */
+.featured-link {
+  background-color: rgba(86, 184, 230, 0.25);
+  padding: 10px;
+}
+
+.featured-link .link-title {
+  text-align: center;
+  color: #5c946e;
+}
+
+/* 物件カード */
+.latestprop-swiper,
+.featured-prop-item {
+  position: relative;
+}
+
+.featured-prop-item .card-img {
+  border-radius: 0;
+  display: block;
+  width: 100%;
+}
+
+.featured-prop-item .card-title {
+  font-size: medium;
+  margin-bottom: 0;
+}
+
+.featured-prop-item .card-header {
+  padding: 5px;
+  text-align: center;
+  font-weight: bold;
+  border-bottom: none;
+  background: transparent;
+}
+
+.featured-prop-item .card-body {
+  padding: 12px 16px;
+  font-size: small;
+  line-height: 1.4em;
+}
+
+.featured-prop-item .prop-type {
+  margin-bottom: 10px;
+}
+
+.featured-prop-item .prop-price {
+  font-weight: bold;
+  font-size: large;
+}
+
+.featured-prop-item .view-more {
+  margin-top: 10px;
+}
+
+.featured-prop-item.card {
+  position: relative;
+  overflow: hidden;
+}
+
+/* バッジ */
+.new-badge,
+.popular-badge {
+  position: absolute;
+  z-index: 10;
+  padding: 5px 30px;
+  font-size: 14px;
+  font-weight: bold;
+  text-align: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.new-badge {
+  top: 5px;
+  left: -35px;
+  background-color: #f37321;
+  color: white;
+  transform: rotate(-45deg);
+}
+
+.popular-badge {
+  top: 15px;
+  right: -35px;
+  background-color: #ffc107;
+  color: #fff;
+  transform: rotate(45deg);
+}
+
+.new-badge span {
+  display: inline-block;
+  padding: 4px 12px;
+  font-size: 12px;
+  line-height: 1;
+  border-radius: 3px;
+}
+
+/* スライダー（Swiper） */
+.swiper {
+  width: 100%;
+  padding-top: 20px;
+}
+
+.swiper-slide {
+  height: auto;
+}
+
+.swiper-slide .card {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.swiper-slide .card .card-body {
+  flex-grow: 1;
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+  color: #27476d !important;
+  background-color: rgba(255, 255, 255, 0.7) !important;
+  border-radius: 50% !important;
+  width: 30px !important;
+  height: 30px !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+}
+
+.swiper-button-next::after,
+.swiper-button-prev::after {
+  font-size: 20px !important;
+  font-weight: bold;
+}
+
+.swiper-pagination-bullet {
+  width: 10px;
+  height: 10px;
+  background-color: #ccc;
+  opacity: 1;
+}
+
+.swiper-pagination-bullet-active {
+  background-color: #27476d;
+}
+
+/* お知らせ */
+.news-scroll-container {
+  max-height: 400px;
+  overflow-y: auto;
+  border: 1px solid #e0e0e0;
+  border-radius: 0.25rem;
+  padding: 0 1rem;
+}
+
+.news-item {
+  padding: 20px 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.news-item:last-child {
+  border-bottom: none;
+}
+
+.news-date {
+  margin-bottom: 5px;
+}
+
+.news-heading {
+  margin-bottom: 8px;
+}
+
+.news-text {
+  line-height: 1.6;
+}
+
+.news-text.has-spacing {
+  margin-bottom: 20px;
+}
+
+/* 会社紹介 */
+.company-intro-header {
+  margin-bottom: 10px;
+}
+
+.company-intro p {
+  margin-bottom: 16px;
+  line-height: 1.8;
+}
+
+.company-intro p:last-child {
+  margin-bottom: 0;
+}
+
+.company-intro .text-muted {
+  display: inline;
+}
+
+.company-intro a {
+  white-space: nowrap;
+}
+
+/* 提携スライダー */
+.affiliation {
+  background-color: white !important;
+}
+
+.slickslider.affiliation img.img-affiliation {
+  max-width: 120px;
+  height: auto;
+}
+
+.slickslider.affiliation .slick-slide {
+  width: 150px !important;
+}
+
+.slickslider .card {
+  margin: 10px;
+  background-color: var(--surface-color);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  width: 250px;
+  border-radius: 10px;
+  overflow: hidden;
+  border: none;
+}
+
+.slickslider .card-body {
+  padding: 0;
+  padding-top: 10px;
+}
+
+.slickslider .card-title,
+.slickslider .card-subtitle {
+  font-size: 1.2rem;
+}
